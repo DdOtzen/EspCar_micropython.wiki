@@ -1,4 +1,4 @@
-#Install driver for CP2102
+# Download of driver for CP2102
 
 Go to [Silocon Labs cp210x driver download page](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads)
 
@@ -10,6 +10,22 @@ Go to [Silocon Labs cp210x driver download page](https://www.silabs.com/develope
 
 
 ## Windows install
+### Verify if driver is missing
+First check if the driver is missing.
+Open "Device manager"
+
+![image](https://github.com/user-attachments/assets/f40b9cf0-0988-45d0-ae0c-9afecc6c3b51)
+
+
+If you see this 
+![image](https://github.com/user-attachments/assets/080396b8-41e9-49e5-a6a1-24c3304e92e7)
+The driver is missing, go to installation.
+
+If you se this 
+![image](https://github.com/user-attachments/assets/de6c3d98-eac9-46d9-acc5-6f37bd638218)
+You already have the driver, no further actions is needed.
+
+### Installation
 Extract the downloaded zip file:
 
 ![image](https://github.com/user-attachments/assets/4e443500-fd65-4a91-90ad-ed74b87af7a3)
