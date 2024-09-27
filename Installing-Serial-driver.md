@@ -9,8 +9,8 @@ Go to [Silocon Labs cp210x driver download page](https://www.silabs.com/develope
 - For Linux there is no need for a driver, it works out of the box
 
 
-## Windows install
-### Verify if driver is missing
+# Windows install
+## Verify if driver is missing
 First check if the driver is missing.
 Open "Device manager"
 
@@ -25,7 +25,7 @@ If you se this
 ![image](https://github.com/user-attachments/assets/de6c3d98-eac9-46d9-acc5-6f37bd638218)
 You already have the driver, no further actions is needed.
 
-### Installation
+## Installation
 Extract the downloaded zip file:
 
 ![image](https://github.com/user-attachments/assets/4e443500-fd65-4a91-90ad-ed74b87af7a3)
